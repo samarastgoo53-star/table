@@ -1,0 +1,17 @@
+# simple_table.py
+# Create and display a simple table in Python
+
+from tabulate import tabulate  # install with: pip install tabulate
+
+# Define table data
+data = [
+    ["Alice", 25, "New York"],
+    ["Bob", 30, "London"],
+    ["Charlie", 22, "Paris"]
+]
+
+# Define column headers
+headers = ["Name", "Age", "City"]
+
+# Print the table
+print(tabulate(data, headers=headers, tablefmt="grid"))
